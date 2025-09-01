@@ -3,6 +3,7 @@
 | Sprint # | Date    | Task Description | IC / OC | Time Spent (min)|
 
 | Sprint 1 | 8/25/25 | Met with my team for the first time, confirmed our project. | IC | 10 |
-| Sprint 1 | 8/27/25 | Outlined what we wanted to add to our project, how we would go about it. | IC | 20 |
-| Sprint 1 | 8/29/25 | We spent time making sure we could run our previously made code. We were able to get it running correctly which is good. | IC | 30 |
 
+| Sprint 1 | 8/27/25 | Outlined what we wanted to add to our project, how we would go about it. | IC | 20 |
+
+| Sprint 1 | 8/29/25 | We spent time making sure we could run our previously made code. We were able to get it running correctly which is good. | IC | 30 |
