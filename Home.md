@@ -1,6 +1,10 @@
-Welcome to the SEOpenCourtFinal wiki!
-1. Our final product was close to what we initially wanted. Also our communication was good.
-2. The start of the project did not go well. We had a lot of trouble figuring out what we wanted to do. Also, having Mac and Windows and navigating that.
-3. We would research a lot more beforehand so we could speed up the process of coding.
-4. We learned a lot about the SDLC as well as using Flutter on our machines. It was tough but interesting learning a new language.
-5. Currently we are sophomores but we would like to continue when we are Seniors.
+**Abstract**
+
+All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowd sourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
+
+Some features of the application
+-A log-in screen that connects to a database, saving user information.
+-An interactive map displaying the locations of each court on campus.
+-A user-specific profile page.
+-Specific "check in" pages for each court.
+-A community tab for users to interact and find teams. 
