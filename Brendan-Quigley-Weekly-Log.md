@@ -1,4 +1,3 @@
-### Brendan Quigley Weekly Sprint Log ### 
 | Sprint # | Date    | Task Description | IC / OC | Time Spent (min)|
 
 ### SPRINT ONE:
