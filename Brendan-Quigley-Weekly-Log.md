@@ -1,6 +1,7 @@
 ### Brendan Quigley Weekly Sprint Log ### 
-
 | Sprint # | Date    | Task Description | IC / OC | Time Spent (min)|
+
+### SPRINT ONE:
 
 | Sprint 1 | 8/25/25 | Met with my team for the first time, confirmed our project. | IC | 10 |
 
