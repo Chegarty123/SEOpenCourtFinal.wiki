@@ -16,10 +16,17 @@ Some features of the application
 
 
 ### Team Ground Rules
+
 -Open communication in person and through text.
+
 -Reasonable response time (within the day).
+
 -Meet at library to work on project.
+
 -Make sure to communicate if you can't make it to a meeting.
+
 -To make decisions, we have to come to an agreement as a group.
+
 -Overcome conflict by talking things out together.
+
 -Every member has to do their portion of the workload.
