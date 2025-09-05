@@ -30,3 +30,9 @@ Some features of the application
 -Overcome conflict by talking things out together.
 
 -Every member has to do their portion of the workload.
+
+### Meeting Log
+
+This is to document out of class meetings.
+
+1. 9/5/2025 - Brendan, Colin, Tyler - 1 hour - Library - We finalized our plan for the first release and what we want to accomplish. Then, we starting working on release 1.
