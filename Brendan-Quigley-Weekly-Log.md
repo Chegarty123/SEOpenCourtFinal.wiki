@@ -7,3 +7,9 @@
 | Sprint 1 | 8/27/25 | Outlined what we wanted to add to our project, how we would go about it. | IC | 20 |
 
 | Sprint 1 | 8/29/25 | We spent time making sure we could run our previously made code. We were able to get it running correctly which is good. | IC | 30 |
+
+### SPRINT TWO:
+
+| Sprint 2 | 9/3/25 | We met with our buddy team and went over abstracts. | IC | 20 |
+
+| Sprint 2 | 9/6/25 | We pivoted our tech stack from Flutter to React Native and set up GitHub Desktop for efficiency increase. | OC | 60|
