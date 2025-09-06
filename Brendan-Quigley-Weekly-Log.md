@@ -10,6 +10,8 @@
 
 ### SPRINT TWO:
 
+| Sprint 2 | 9/1/25 | I spent time fixing my file paths for my project from last year. | OC | 10 |
+
 | Sprint 2 | 9/3/25 | We met with our buddy team and went over abstracts. | IC | 20 |
 
-| Sprint 2 | 9/6/25 | We pivoted our tech stack from Flutter to React Native and set up GitHub Desktop for efficiency increase. | OC | 60|
+| Sprint 2 | 9/6/25 | We pivoted our tech stack from Flutter to React Native and set up GitHub Desktop for efficiency increase. | OC | 60 |
