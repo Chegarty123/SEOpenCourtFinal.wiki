@@ -1,4 +1,4 @@
-### Abstract
+### Abstract:
 
 All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowd sourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
 
@@ -15,7 +15,7 @@ Some features of the application
 -A community tab for users to interact and find teams. 
 
 
-### Team Ground Rules
+### Team Ground Rules:
 
 -Open communication in person and through text.
 
@@ -31,7 +31,7 @@ Some features of the application
 
 -Every member has to do their portion of the workload.
 
-### Test Scenarios
+### Test Scenarios:
 
 Sprint One
 
@@ -46,12 +46,12 @@ Test 4: User is able to interact with the map, located on the Map page. => Work 
 Test 5: The user effectively logs out of the application using the "logout" button. => Success.
 
 
-### Meeting Log
+### Meeting Log:
 
 This is to document out of class meetings.
 
 1. 9/6/2025 - Brendan, Colin, Tyler - 1 hour - On campus - We moved our tech stack from Flutter to React Native.
 2. 9/12/2025 - Brendan, Colin, Tyler - 2.5 hours - On Campus - We started creating our app. This includes creating the distinct pages, adding Firebase user authentication, and linking the map API.
 
-AI Notice:
+### AI Notice:
 We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
