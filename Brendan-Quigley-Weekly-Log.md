@@ -18,3 +18,9 @@
 
 ### SPRINT THREE:
 
+| Sprint 3 | 9/8/25 | We worked on creating a wireframe for our app. This gave us a layout of what we wanted. | IC | 40 |
+
+| Sprint 3 | 9/10/25 | Began adding the user login and signup pages. Worked on linking them to Firebase. | IC | 40 |
+
+| Sprint 3 | 9/12/25 | Spent time in class fixing some issues with ExpoGo versions. We were able to make the correct fixes on everyone's devices. | IC | 40 |
+
