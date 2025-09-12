@@ -33,7 +33,7 @@ Some features of the application
 
 ### Test Scenarios
 
-## Sprint One
+# Sprint One
 
 Test 1: User creates an account, and the account details are added to the Firebase. => Success.
 
