@@ -20,3 +20,5 @@ SPRINT THREE:
 | Sprint 3 | 9/10/25 | I met with my team in class and we started reimplementing login and page navigation features features we had in our old Flutter app to React Native to test on Expo. | IC | 40 |
 
 | Sprint 3 | 9/12/25 | I met with my team in class and we troubleshooted some issues we had with updating old Expo versions and ensuring we could get new features up and running on everyone's devices. | IC | 40 |
+
+| Sprint 3 | 9/12/25 | I Added React Native Map dependencies, a foundation for the map screen, and a file containing map marker information. I also, added a gitignore and gitattributes file along with adding multiple styling updates to the Map Page, changing some text on the Home Page, and adding an image of our logo to the Home Page | OC | 210 |
