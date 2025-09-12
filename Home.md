@@ -31,6 +31,15 @@ Some features of the application
 
 -Every member has to do their portion of the workload.
 
+### Test Scenarios
+
+Test 1: User creates an account, and the account details are added to the Firebase. => Success.
+Test 2: The user logs in with their created account details, and sees the homepage. => Success.
+Test 3: The user navigates through screens using the bottom window bar. => Success.
+Test 4: User is able to interact with the map, located on the Map page. => Work in progress.
+Test 5: The user effectively logs out of the application using the "logout" button. => Success.
+
+
 ### Meeting Log
 
 This is to document out of class meetings.
