@@ -15,3 +15,6 @@
 | Sprint 2 | 9/3/25 | We met with our buddy team and went over abstracts. | IC | 20 |
 
 | Sprint 2 | 9/6/25 | We pivoted our tech stack from Flutter to React Native and set up GitHub Desktop for efficiency increase. | OC | 60 |
+
+### SPRINT THREE:
+
