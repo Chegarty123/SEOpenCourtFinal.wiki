@@ -36,3 +36,4 @@ Some features of the application
 This is to document out of class meetings.
 
 1. 9/6/2025 - Brendan, Colin, Tyler - 1 hour - On campus - We moved our tech stack from Flutter to React Native.
+2. 9/12/2025 - Brendan, Colin, Tyler - 2.5 hours - On Campus - We started creating our app. This includes creating the distinct pages, adding Firebase user authentication, and linking the map API.
