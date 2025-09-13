@@ -21,4 +21,6 @@ SPRINT THREE:
 
 | Sprint 3 | 9/12/25 | I met with my team in class and we troubleshooted some issues we had with updating old Expo versions and ensuring we could get new features up and running on everyone's devices. | IC | 40 |
 
-| Sprint 3 | 9/12/25 | I Added React Native Map dependencies, a foundation for the map screen, and a file containing map marker information. I also, added a gitignore and gitattributes file along with adding multiple styling updates to the Map Page, changing some text on the Home Page, and adding an image of our logo to the Home Page | OC | 210 |
+| Sprint 3 | 9/12/25 | I added React Native Map dependencies, a foundation for the map screen, and a file containing map marker information. I also, added a gitignore and gitattributes file along with adding multiple styling updates to the Map Page, changing some text on the Home Page, and adding an image of our logo to the Home Page. | OC | 210 |
+
+| Sprint 3 | 9/13/25 | I added markers and slide cards to represent every Villanova University basketball court on the map page. I also changed the map style to satellite view mode. | OC | 90 |
