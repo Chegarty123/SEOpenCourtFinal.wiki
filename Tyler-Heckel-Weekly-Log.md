@@ -1,6 +1,7 @@
 ### | Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
 
 SPRINT ONE:
+
 | Sprint 1 | 8/25/25 | I met with my team to discuss and confirm our project plan. | IC | 10 |
 
 | Sprint 1 | 8/27/25 | Met to outline the first new features we want to add to our project. | IC | 20 |
@@ -8,6 +9,7 @@ SPRINT ONE:
 | Sprint 1 | 8/29/25 | We located our old files and github repository, downloaded the code, and ran the app to ensure it still functioned as it did previously. | IC | 30 |
 
 SPRINT TWO:
+
 | Sprint 2 | 9/1/25 | I spent time testing our old app's functionality on my computer and installing updated dependencies. | OC | 15 |
 
 | Sprint 2 | 9/3/25 | We met with out buddy team in class to listen to each other's abstracts and feedback. | IC | 10 |
@@ -15,6 +17,7 @@ SPRINT TWO:
 | Sprint 2 | 9/6/25 | I met with my team and we pivoted our project tech stack from using Flutter to using React Native. | OC | 60 |
 
 SPRINT THREE:
+
 | Sprint 3 | 9/8/25 | I met with my team in class and we began sketching/wireframing new features we want to add. | IC | 40 |
 
 | Sprint 3 | 9/10/25 | I met with my team in class and we started reimplementing login and page navigation features features we had in our old Flutter app to React Native to test on Expo. | IC | 40 |
