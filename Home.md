@@ -16,6 +16,9 @@ Some features of the application
 
 -A community tab for users to interact and find teams. 
 
+### Adjustments from CSC 4700:
+
+Since we are continuing our project from CSC 4700, we had a solid baseline. However, after reviewing our final presentation from that semester, we came up with multiple areas of potential improvement. Primarily, we want to alter our tech stack by moving from Flutter to React Native. We believe doing this will give us a bit more flexibility with mobile app development. Next, we want to clean up the UI of our application. This will make the app look better and more approachable. Also, we want to connect our "player-tracker" to Firebase, so we can track users at a deeper level. 
 
 ### Team Ground Rules:
 
