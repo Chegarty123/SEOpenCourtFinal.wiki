@@ -4,6 +4,8 @@ All across Villanova, there are several basketball courts available for use. How
 
 Some features of the application
 
+-Fully functional on mobile devices.
+
 -A log-in screen that connects to a database, saving user information.
 
 -An interactive map displaying the locations of each court on campus.
