@@ -48,7 +48,7 @@ Test 2: The user logs in with their created account details, and sees the homepa
 
 Test 3: The user navigates through screens using the bottom window bar. => Success.
 
-Test 4: User is able to interact with the map, located on the Map page. => Work in progress.
+Test 4: User is able to interact with the map, located on the Map page. => Success.
 
 Test 5: The user effectively logs out of the application using the "logout" button. => Success.
 
