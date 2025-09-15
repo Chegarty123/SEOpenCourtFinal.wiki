@@ -38,6 +38,8 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 ### Test Scenarios:
 
+In order to pass a test, each scenario has to correctly run at least twice.
+
 Sprint One
 
 Test 1: User creates an account, and the account details are added to the Firebase. => Success.
