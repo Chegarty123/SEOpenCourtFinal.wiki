@@ -1,6 +1,8 @@
+## SPRINT LOGS
+
 | Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
 
-## SPRINT ONE:
+# SPRINT ONE:
 
 | Sprint 1 | 8/25/25 | Met with my team for the first time to confirm our project. | IC | 10 |
 
@@ -8,7 +10,7 @@
 
 | Sprint 1 | 8/29/25 | Spent time trying to run our old code from our project. It ended up working, which is great. | IC | 30 |
 
-## SPRINT TWO:
+# SPRINT TWO:
 
 | Sprint 2 | 9/1/25 | I had to reinstall Flutter and get our old app running on my device | OC | 10 |
 
@@ -16,7 +18,7 @@
 
 | Sprint 2 | 9/6/25 | We met up together and decided to pivot from Dart and Flutter to React Native. We felt it would be better for the future, and we were more comfortable with it.  | OC | 60 |
 
-## SPRINT THREE
+# SPRINT THREE
 
 | Sprint 3 | 9/8/25 | I met with my team in class and we sketched up a rough wireframe of what we wanted our improved app to look like on my iPad | IC | 40 |
 
