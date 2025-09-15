@@ -23,5 +23,6 @@
 | Sprint 3 | 9/10/25 | Began adding the user login and signup pages. Began researching how to link them to Firebase. | IC | 40 |
 
 | Sprint 3 | 9/12/25 | Spent time in class fixing some issues with ExpoGo versions. We were able to make the correct fixes on everyone's devices. | IC | 40 |
+
 | Sprint 3 | 9/12/25 | I worked on finalizing the login and signup pages, and then connected them to Firebase. Then, I created the Home, Settings, and Profile pages, and added navigation through pages. Finally, I added the navigation bar on the bottom of our app. | OC | 150 |
 
