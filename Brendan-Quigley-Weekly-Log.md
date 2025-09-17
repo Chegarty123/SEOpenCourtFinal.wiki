@@ -28,4 +28,5 @@
 
 ### SPRINT FOUR:
 
+| Sprint 4 | 9/17/25 | I spent time resolving merge conflicts on the main branch. Also, we met and did our sprint retrospective and planned for this sprint. | IC | 30 |
 
