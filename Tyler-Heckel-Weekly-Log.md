@@ -27,3 +27,7 @@ SPRINT THREE:
 | Sprint 3 | 9/12/25 | I added React Native Map dependencies, a foundation for the map screen, and a file containing map marker information. I also, added a gitignore and gitattributes file along with adding multiple styling updates to the Map Page, changing some text on the Home Page, and adding an image of our logo to the Home Page. | OC | 210 |
 
 | Sprint 3 | 9/13/25 | I added markers and slide cards to represent every Villanova University basketball court on the map page. I also changed the map style to satellite view mode. | OC | 90 |
+
+SPRINT FOUR:
+
+| Sprint 4 | 9/17/25 | I met with my team in class and we began planning for Sprint 4 and Release 2 as well as resolving merge conflicts from Release 1. | IC | 40 |
