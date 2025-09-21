@@ -28,5 +28,9 @@
 
 ### SPRINT FOUR:
 
+| Sprint 4 | 9/15/25 | We spent time presenting the status of our projects. We also listened to the presentations for other projects in the class. | IC | 30 |
+
 | Sprint 4 | 9/17/25 | I spent time resolving merge conflicts on the main branch. Also, we met and did our sprint retrospective and planned for this sprint. | IC | 30 |
+
+| Sprint 4 | 9/19/25 | We spent time specifically pinning down what we wanted to accomplish in the upcoming week. This would give us a good idea of what we want to do, and how much time we want to allocate. | IC | 30 |
 
