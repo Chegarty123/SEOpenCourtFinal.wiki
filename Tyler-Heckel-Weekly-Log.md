@@ -30,4 +30,6 @@ SPRINT THREE:
 
 SPRINT FOUR:
 
+| Sprint 4 | 9/15/25 | I presented Release 1 to the class with my team members. | IC | 30 |
+
 | Sprint 4 | 9/17/25 | I met with my team in class and we began planning for Sprint 4 and Release 2 as well as resolving merge conflicts from Release 1. | IC | 40 |
