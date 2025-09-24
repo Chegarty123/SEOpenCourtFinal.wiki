@@ -33,3 +33,9 @@ SPRINT FOUR:
 | Sprint 4 | 9/15/25 | I presented Release 1 to the class with my team members. | IC | 30 |
 
 | Sprint 4 | 9/17/25 | I met with my team in class and we began planning for Sprint 4 and Release 2 as well as resolving merge conflicts from Release 1. | IC | 40 |
+
+SPRINT FIVE:
+
+| Sprint 5 | 9/22/25 | We met with our buddy team to discuss current progress and feedback. | IC | 30 |
+
+| Sprint 5 | 9/24/25 | I looked into some documentation and videos on implementing some of the new map features we are focusing on. | IC | 40 |
