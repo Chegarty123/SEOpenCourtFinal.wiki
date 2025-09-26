@@ -52,10 +52,10 @@ Test 4: User is able to interact with the map, located on the Map page. => Succe
 
 Test 5: The user effectively logs out of the application using the "logout" button. => Success.
 
-| Scenario  | Sprint One | Sprint Two |
-| ------------- | ------------- | ------------ |
-| Content Cell  | Content Cell  | content cell |
-| Content Cell  | Content Cell  | content cell |
+| Scenario  | Sprint One | Sprint Two | Sprint Three |
+| ------------- | ------------- | ------------ | ------------
+| Content Cell  | Content Cell  | content cell | content cell |
+| Content Cell  | Content Cell  | content cell | content cell |
 
 
 ### Meeting Log:
