@@ -37,3 +37,4 @@ SPRINT FIVE:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 5 | 9/22/25 | We met with our buddy team to discuss current progress and feedback. | IC | 30 |
 | Sprint 5 | 9/24/25 | I looked into some documentation and videos on implementing some of the new map features we are focusing on. | IC | 40 |
+| Sprint 5 | 9/26/25 | I fixed the formatting of my Weekly Logs to appear as a table structure. | IC | 40 |
