@@ -1,41 +1,39 @@
-### | Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
-
 SPRINT ONE:
 
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 1 | 8/25/25 | I met with my team to discuss and confirm our project plan. | IC | 10 |
-
 | Sprint 1 | 8/27/25 | Met to outline the first new features we want to add to our project. | IC | 20 |
-
 | Sprint 1 | 8/29/25 | We located our old files and github repository, downloaded the code, and ran the app to ensure it still functioned as it did previously. | IC | 30 |
 
 SPRINT TWO:
 
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 2 | 9/1/25 | I spent time testing our old app's functionality on my computer and installing updated dependencies. | OC | 15 |
-
 | Sprint 2 | 9/3/25 | We met with out buddy team in class to listen to each other's abstracts and feedback. | IC | 10 |
-
 | Sprint 2 | 9/6/25 | I met with my team and we pivoted our project tech stack from using Flutter to using React Native. | OC | 60 |
 
 SPRINT THREE:
 
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 3 | 9/8/25 | I met with my team in class and we began sketching/wireframing new features we want to add. | IC | 40 |
-
 | Sprint 3 | 9/10/25 | I met with my team in class and we started reimplementing login and page navigation features features we had in our old Flutter app to React Native to test on Expo. | IC | 40 |
-
 | Sprint 3 | 9/12/25 | I met with my team in class and we troubleshooted some issues we had with updating old Expo versions and ensuring we could get new features up and running on everyone's devices. | IC | 40 |
-
 | Sprint 3 | 9/12/25 | I added React Native Map dependencies, a foundation for the map screen, and a file containing map marker information. I also, added a gitignore and gitattributes file along with adding multiple styling updates to the Map Page, changing some text on the Home Page, and adding an image of our logo to the Home Page. | OC | 210 |
-
 | Sprint 3 | 9/13/25 | I added markers and slide cards to represent every Villanova University basketball court on the map page. I also changed the map style to satellite view mode. | OC | 90 |
 
 SPRINT FOUR:
 
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 4 | 9/15/25 | I presented Release 1 to the class with my team members. | IC | 30 |
-
 | Sprint 4 | 9/17/25 | I met with my team in class and we began planning for Sprint 4 and Release 2 as well as resolving merge conflicts from Release 1. | IC | 40 |
 
 SPRINT FIVE:
 
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 5 | 9/22/25 | We met with our buddy team to discuss current progress and feedback. | IC | 30 |
-
 | Sprint 5 | 9/24/25 | I looked into some documentation and videos on implementing some of the new map features we are focusing on. | IC | 40 |
