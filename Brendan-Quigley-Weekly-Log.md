@@ -1,5 +1,3 @@
-| Sprint # | Date    | Task Description | IC / OC | Time Spent (min)|
-
 ### SPRINT ONE:
 
 | Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
