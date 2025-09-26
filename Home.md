@@ -54,11 +54,11 @@ Test 5: The user effectively logs out of the application using the "logout" butt
 
 | Scenario  | Sprint One | Sprint Two | Sprint Three |
 | ------------- | ------------- | ------------ | ------------
-| Content Cell  | Content Cell  | content cell | content cell |
-| Content Cell  | Content Cell  | content cell | content cell |
-| content       | content       | content      | content      |
-| content       | content       | content      | content      |
-| content       | content       | content      | content      |
+| Content Cell  | PASS | content cell | content cell |
+| Content Cell  | PASS | content cell | content cell |
+| content       | PASS | content      | content      |
+| content       | PASS | content      | content      |
+| content       | PASS | content      | content      |
 
 ### Meeting Log:
 
