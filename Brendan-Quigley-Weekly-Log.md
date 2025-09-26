@@ -34,4 +34,8 @@
 | Sprint 4 | 9/19/25 | We spent time specifically pinning down what we wanted to accomplish in the upcoming week. This would give us a good idea of what we want to do, and how much time we want to allocate. | IC | 15 |
 
 ### SPRINT FIVE:
-
+| Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
+|----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
+| Sprint 5 | 9/22/25 | We met with our buddy team to provide a status update.         | IC | 30    |
+| Sprint 5 | 9/24/25 | I spent time researching formats for the profile page.         | IC   | 30    |
+| Sprint 5 | 9/26/25 | We spent class time fixing our GitHub weekly logs. | IC | 30 |
