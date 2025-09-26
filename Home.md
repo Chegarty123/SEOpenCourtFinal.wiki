@@ -56,7 +56,9 @@ Test 5: The user effectively logs out of the application using the "logout" butt
 | ------------- | ------------- | ------------ | ------------
 | Content Cell  | Content Cell  | content cell | content cell |
 | Content Cell  | Content Cell  | content cell | content cell |
-
+| content       | content       | content      | content      |
+| content       | content       | content      | content      |
+| content       | content       | content      | content      |
 
 ### Meeting Log:
 
