@@ -2,7 +2,7 @@
 
 ### SPRINT ONE:
 
-| Sprint   | Date    | Description                                                                                                      | Role | Time |
+| Sprint   | Date    | Description                                                                                                      | Role | Time (Min) |
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 1 | 8/25/25 | Met with my team for the first time, confirmed our project.                                                      | IC   | 10    |
 | Sprint 1 | 8/27/25 | Outlined what we wanted to add to our project, how we would go about it.                                         | IC   | 20    |
