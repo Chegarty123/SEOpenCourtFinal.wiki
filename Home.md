@@ -16,7 +16,7 @@ Some features of the application
 
 -A community tab for users to interact and find teams. 
 
--Note: This abstract was reviewed on 10/5/2025 and is consistent with the progress being made.
+### Note: This abstract was reviewed on 10/5/2025 and is consistent with the progress being made.
 
 ### Adjustments from CSC 4700:
 
