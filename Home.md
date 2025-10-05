@@ -40,17 +40,6 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 In order to pass a test, each scenario has to correctly run at least twice.
 
-Sprint One
-
-
-Test 2: The user logs in with their created account details, and sees the homepage. => Success.
-
-Test 3: The user navigates through screens using the bottom window bar. => Success.
-
-Test 4: User is able to interact with the map, located on the Map page. => Success.
-
-Test 5: The user effectively logs out of the application using the "logout" button. => Success.
-
 | Scenario  | Sprint One | Sprint Two | Sprint Three |
 | ------------- | ------------- | ------------ | ------------
 | Test 1: User creates an account, and the account details are added to the Firebase.  | PASS | Awaiting Test... | Awaiting Test... |
