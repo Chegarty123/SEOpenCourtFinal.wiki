@@ -64,7 +64,7 @@ This is to document out of class meetings.
 
 | Release One | Release Two |
 | ------------- | ------------- |
-| For this sprint, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the sprint, so we can maximize each time period. For the next sprint, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| |
+| For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| |
 ### AI Notice:
 -We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
 -Used AI to help connect user profiles to Firebase.
