@@ -75,4 +75,5 @@ Sprint One: For this sprint, we all communicated pretty well and made a good amo
 
 
 ### AI Notice:
-We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
+-We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
+-Used AI to help connect user profiles to Firebase.
