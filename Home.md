@@ -70,6 +70,9 @@ This is to document out of class meetings.
 | ------------- | ------------- |
 | For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| |
 
+### Defects:
+-Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
+
 ### AI Notice:
 -We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
 
