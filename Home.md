@@ -44,11 +44,11 @@ In order to pass a test, each scenario has to correctly run at least twice.
 
 | Scenario  | Sprint One | Sprint Two | Sprint Three |
 | ------------- | ------------- | ------------ | ------------
-| Test 1: User creates an account, and the account details are added to the Firebase.  | PASS | Awaiting Test... | Awaiting Test... |
-| Test 2: The user logs in with their created account details, and sees the homepage.  | PASS | Awaiting Test... | Awaiting Test... |
-| Test 3: The user navigates through screens using the bottom window bar. | PASS | Awaiting Test... | Awaiting Test... |
-| Test 4: User is able to interact with the map, located on the Map page. | PASS | Awaiting Test... | Awaiting Test... |
-| Test 5: The user effectively logs out of the application using the "logout" button. | PASS | Awaiting Test... | Awaiting Test... |
+| Test 1: User creates an account, and the account details are added to the Firebase.  | PASS | PASS | Awaiting Test... |
+| Test 2: The user logs in with their created account details, and sees the homepage.  | PASS | PASS | Awaiting Test... |
+| Test 3: The user navigates through screens using the bottom window bar. | PASS | PASS | Awaiting Test... |
+| Test 4: User is able to interact with the map, located on the Map page. | PASS | PASS | Awaiting Test... |
+| Test 5: The user effectively logs out of the application using the "logout" button. | PASS | PASS | Awaiting Test... |
 
 ### Meeting Log:
 
