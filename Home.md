@@ -42,7 +42,7 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 In order to pass a test, each scenario has to correctly run at least twice.
 
-| Scenario  | Sprint One | Sprint Two | Sprint Three |
+| Scenario  | Release One | Release Two | Release Three |
 | ------------- | ------------- | ------------ | ------------
 | Test 1: User creates an account, and the account details are added to the Firebase.  | PASS | PASS | Awaiting Test... |
 | Test 2: The user logs in with their created account details, and sees the homepage.  | PASS | PASS | Awaiting Test... |
