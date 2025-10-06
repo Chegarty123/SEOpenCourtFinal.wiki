@@ -45,5 +45,5 @@
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 6 | 9/29/25 | We spent time making some aesthetic changes to the page. This included rearranging the bottom tab, and updating our logo.  | IC | 30    |
 | Sprint 6 | 10/1/25 | I spent time designing and working on the profile page.         | OC   | 70    |
-| Sprint 6 | 10/3/25 | In class we met and talked about our plan for the weekend. We also made a few smaller changes to the application.| IC | 30 |
+| Sprint 6 | 10/3/25 | In class we met and talked about our plan for the weekend. We also made a few smaller changes to the application.| IC | 30 | | Sprint 6 | 10/3/25 | In class we met and talked about our plan for the weekend. We also made a few smaller changes to the application.| IC | 30 |
 
