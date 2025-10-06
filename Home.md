@@ -52,6 +52,7 @@ In order to pass a test, each scenario has to correctly run at least twice.
 
 ### Meeting Log:
 
+
 This is to document out of class meetings.
 
 | Date       | Attendance                     | Duration              | Summary                                                                                                                                                      |
@@ -60,6 +61,7 @@ This is to document out of class meetings.
 | 9/12/2025   | Brendan, Colin, Tyler          | 2.5 hours – On Campus  | We started creating our app. This includes creating the distinct pages, adding Firebase user authentication, and linking the map API.                       |
 | 9/26/2025   | Brendan, Colin, Tyler          | 2 hours – On Campus    | We made substantial progress for our next release. This included changes to the map page, profile page, and more.                                           |
 | 10/5/2025   | Brendan, Colin, Tyler          | 3 hours – On Campus    | We made our final changes for release two. This includes updates to the profile page, map page, and home screen. Also, we connected each user profile to Firebase, so it would save correctly. |
+
 
 
 ### Release Retrospectives:
