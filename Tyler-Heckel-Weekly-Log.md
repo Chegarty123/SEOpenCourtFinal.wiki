@@ -38,3 +38,18 @@ SPRINT FIVE:
 | Sprint 5 | 9/22/25 | We met with our buddy team to discuss current progress and feedback. | IC | 30 |
 | Sprint 5 | 9/24/25 | I looked into some documentation and videos on implementing some of the new map features we are focusing on. | IC | 40 |
 | Sprint 5 | 9/26/25 | I fixed the formatting of my Weekly Logs to appear as a table structure. | IC | 40 |
+
+SPRINT SIX:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 6 | 9/29/25 | Met with my team to establish goals and responsibilities for the week. | IC | 30 |
+| Sprint 6 | 10/1/25 | Added live user location functionality to the map screen. | IC | 40 |
+| Sprint 6 | 10/3/25 | Made general styling and formatting changes to the map screen. | OC | 40 |
+| Sprint 6 | 10/5/25 | Made it so the map zooms closer to a court when you click its marker, added a Find My Location button that navigates back to your current location, and added a feature that makes a popup occur when clicking on a sliding card which allows the user to click Yes or No to navigate to that court's check in page. Also, added some placeholders for the check-in pages. | OC | 150 |
+
+SPRINT SEVEN:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 7 | 10/6/25 | Presented and listened to other teams present their Release 2 updates. Also, met with my team to discuss this week's goals. | IC | 50 |
