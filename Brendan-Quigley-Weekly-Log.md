@@ -52,5 +52,10 @@
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 7 | 10/6/25 | On this day we presented our release two demonstration and listened to the other teams.  | IC | 50    |
 | Sprint 7 | 10/8/25 | We worked on the past retrospective and also planned for the next release. | IC   | 15 |
-| Sprint 7 | 10/10/25 | | IC | 30 | 
 
+### SPRINT EIGHT:
+| Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
+|----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
+| Sprint 8 | 10/20/25 | We spent time distributing tasks and making slight tweaks. | IC | 50 |
+| Sprint 8 | 10/22/25 | Looked at the Trello board and reorganized it. | IC | 50 |
+| Sprint 8 | 10/24/25 | Worked on changes to the distinct court "check-in" pages. | IC | 50 | 
