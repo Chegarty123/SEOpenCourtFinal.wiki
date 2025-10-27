@@ -57,5 +57,5 @@
 | Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 8 | 10/20/25 | We spent time distributing tasks and making slight tweaks. | IC | 50 |
-| Sprint 8 | 10/22/25 | Looked at the Trello board and reorganized it. | IC | 50 |
+| Sprint 8 | 10/22/25 | Looked at the Trello board and reorganized it. | IC | 30 |
 | Sprint 8 | 10/24/25 | Worked on changes to the distinct court "check-in" pages. | IC | 50 | 
