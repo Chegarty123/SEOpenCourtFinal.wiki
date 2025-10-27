@@ -59,3 +59,10 @@
 | Sprint 8 | 10/20/25 | We spent time distributing tasks and making slight tweaks. | IC | 50 |
 | Sprint 8 | 10/22/25 | Looked at the Trello board and reorganized it. | IC | 30 |
 | Sprint 8 | 10/24/25 | Worked on changes to the distinct court "check-in" pages. | IC | 50 | 
+
+### SPRINT NINE:
+| Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
+|----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
+| Sprint 9 | 10/27/25 | We met with our buddy team and redistributed tasks for the rest of this release. | IC | 50 |
+| Sprint 9 | 10/29/25 | | | |
+| Sprint 9 | 10/31/25 | | | | 
