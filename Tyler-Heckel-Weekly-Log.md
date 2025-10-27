@@ -54,3 +54,17 @@ SPRINT SEVEN:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint 7 | 10/6/25 | Presented and listened to other teams present their Release 2 updates. Also, met with my team to discuss this week's goals. | IC | 50 |
 | Sprint 7 | 10/8/25 | Worked with my team to complete the Release 2 retrospective. | IC | 30 |
+
+SPRINT EIGHT:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 8 | 10/20/25 | Discussed where we want our project to be in 4 weeks and what our must-haves are for this major release. | IC | 30 |
+| Sprint 8 | 10/22/25 | Reorganized Trello board and allocated tasks. | IC | 50 |
+| Sprint 8 | 10/24/25 | Made some minor changes to the court check-in pages. | IC | 50 |
+
+SPRINT NINE:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 9 | 10/27/25 | We met with our buddy team to share progress and we assigned new tasks on our Trello board based on feedback. | IC | 50 |
