@@ -49,12 +49,12 @@ In order to pass a test, each scenario has to correctly run at least twice.
 | Test 3: The user navigates through screens using the bottom window bar. | PASS | PASS | Awaiting Test... |
 | Test 4: User is able to interact with the map, located on the Map page. | PASS | PASS | Awaiting Test... |
 | Test 5: The user effectively logs out of the application using the "logout" button. | PASS | PASS | Awaiting Test... |
-| Test 6: The user navigates to a court check-in page. | FAIL | FAIL | Awaiting Test... |
-| Test 7: The user can type in chat. | FAIL | FAIL | Awaiting Test... |
-| Test 8: The user can read other peoples messages in chat. | FAIL | FAIL | Awaiting Test... |
-| Test 9: The user can find their current location on the map. | FAIL | FAIL | Awaiting Test... |
-| Test 10: The user navigates to a court check in page. | FAIL | FAIL | Awaiting Test... |
-| Test 11: User information is saved on profile page and persists between log-ins. | FAIL | FAIL | Awaiting Test... |
+| Test 6: The user navigates to a court check-in page. | Not implemented yet | Not implemented yet | Awaiting Test... |
+| Test 7: The user can type in chat. | Not implemented yet | Not implemented yet | Awaiting Test... |
+| Test 8: The user can read other peoples messages in chat. | Not implemented yet | Not implemented yet | Awaiting Test... |
+| Test 9: The user can find their current location on the map. | Not implemented yet | Not implemented yet | Awaiting Test... |
+| Test 10: The user navigates to a court check in page. | Not implemented yet | Not implemented yet | Awaiting Test... |
+| Test 11: User information is saved on profile page and persists between log-ins. | Not implemented yet | Not implemented yet | Awaiting Test... |
 
 
 ### Meeting Log:
