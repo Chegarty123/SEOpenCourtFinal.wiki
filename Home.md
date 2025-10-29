@@ -40,7 +40,7 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 ### Test Scenarios:
 
-In order to pass a test, each scenario has to correctly run at least twice.
+In order to pass a test, each scenario has to correctly run at least twice by the end of the release.
 
 | Scenario  | Release One | Release Two | Release Three |
 | ------------- | ------------- | ------------ | ------------
