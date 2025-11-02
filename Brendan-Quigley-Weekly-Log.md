@@ -65,4 +65,4 @@
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 9 | 10/27/25 | We met with our buddy team and redistributed tasks for the rest of this release. | IC | 50 |
 | Sprint 9 | 10/29/25 | We updated our test scenarios and also added new ones. | IC | 30 |
-| Sprint 9 | 10/31/25 | | | | 
+| Sprint 9 | 10/31/25 | Worked on updates the map page. Specifically, implementing full screen and zoom. | IC | 35 | 
