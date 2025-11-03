@@ -70,3 +70,9 @@ SPRINT NINE:
 | Sprint 9 | 10/27/25 | We met with our buddy team to share progress and we assigned new tasks on our Trello board based on feedback. | IC | 50 |
 | Sprint 9 | 10/29/25 | I edited the map screen to make it so it loads in focused on user location. | IC | 50 |
 | Sprint 9 | 10/31/25 | I edited the map screen to add a button that opens the map into a full screen modal view that links with the original map view. | IC | 50 |
+
+SPRINT TEN:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 10 | 11/3/25 |  | IC | 50 |
