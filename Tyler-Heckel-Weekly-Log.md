@@ -75,4 +75,16 @@ SPRINT TEN:
 
 | Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sprint 10 | 11/3/25 |  | IC | 50 |
+| Sprint 10 | 11/3/25 | Began planning our poster. | IC | 50 |
+| Sprint 10 | 11/5/25 | Worked on general re-designing and organizing Trello tasks. | IC | 50 |
+| Sprint 10 | 11/7/25 | Debugged some small issues. | IC | 50 |
+
+SPRINT ELEVEN:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 11 | 11/10/25 | Added walking distance to courts and changed distance to miles on home screen. Made it so you can only check into one court at a time. | IC | 50 |
+| Sprint 11 | 11/11/25 | Changed court marker name text popups to fit the dark theme. | OC | 30 |
+| Sprint 11 | 11/12/25 | Added badge system, logic for assigning badges to accounts, and the ability to display and view badges on user accounts. | OC | 180 |
+| Sprint 11 | 11/12/25 | Adjusted some badge assigning logic. | IC | 30 |
+| Sprint 11 | 11/14/25 |  | IC | 50 |
