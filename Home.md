@@ -90,8 +90,8 @@ This is to document out of class meetings.
 | ------------- | ------------- | ------------- |
 | Name: Kenny Jorge | Name: George Georgelis | Name: Emmett Shea | 
 | Time Spent on App: 90 minutes | Time Spent on App: 15 minutes | Time Spent on App: 30 minutes| 
-| Feedback: | Feedback: | Feedback: | 
-| How We Will Address It: | How We Will Address It: | How We Will Address It: | 
+| Feedback: As someone who plays basketball on campus, Kenny liked the idea behind the app. After using it, he suggested "dark mode," specific GIFs for chat, and the ability to react to chat messages.| Feedback: George also thought the idea behind our application was very interesting and useful. He suggested adding a feature that listed a users walking distance (in minutes) in relation to each court. | Feedback: Emmett liked the community aspect of our app. Specifically, he enjoyed the friend list and the user messaging. He suggested the creation of group chats for multiple users. Also, he said that when we are ready to deploy our app, we should post on social media and spread around QR codes for our app. | 
+| How We Will Address It: To address his comments, we made our app "dark mode," since it appears easier on the eyes that way. Also, we have GIFs and chat reactions added. | How We Will Address It: We added the walking distance (in minutes) next to each court. This gives users a rough idea of how far each court it from their current location. | How We Will Address It: We added the ability to create group chats within the direct messaging page. Also, in terms of marketing, we are going to follow Emmett's suggestions by spreading QR codes around campus and promoting it on numerous social media applications. | 
 
 ### Defects:
 -Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
