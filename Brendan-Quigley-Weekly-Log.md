@@ -67,7 +67,7 @@
 | Sprint 9 | 10/29/25 | We updated our test scenarios and also added new ones. | IC | 30 |
 | Sprint 9 | 10/31/25 | Worked on updates the map page. Specifically, implementing full screen and zoom. | IC | 35 | 
 
-### SPRINT NINE:
+### SPRINT TEN:
 | Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
 |----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
 | Sprint 10 | 11/3/25 | Began planning our poster. | IC | 50 |
