@@ -88,7 +88,10 @@ This is to document out of class meetings.
 
 | Alpha Tester One: | Alpha Tester Two: | Alpha Tester Three: |
 | ------------- | ------------- | ------------- |
-| one | two | three | 
+| Name: Kenny Jorge | Name: George Georgelis | Name: Emmett Shea | 
+| Time Spent on App: 90 minutes | Time Spent on App: 15 minutes | Time Spent on App: 30 minutes| 
+| Feedback: | Feedback: | Feedback: | 
+| How We Will Address It: | How We Will Address It: | How We Will Address It: | 
 
 ### Defects:
 -Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
