@@ -76,9 +76,9 @@ This is to document out of class meetings.
 
 ### Release Retrospectives:
 
-| Release One | Release Two |
-| ------------- | ------------- |
-| For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| For this past release, we did a good job of communicating and splitting up the work evenly. This allowed us to all work at our own pace and distribute the work in a way that was optimal for everyone. For the next release we should work on organizing our code and continuing to meet earlier in the process. |
+| Release One | Release Two | Release Three |
+| ------------- | ------------- | ------------- |
+| For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| For this past release, we did a good job of communicating and splitting up the work evenly. This allowed us to all work at our own pace and distribute the work in a way that was optimal for everyone. For the next release we should work on organizing our code and continuing to meet earlier in the process. | This was definitely our most productive release to date. | 
 
 ### Defects:
 -Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
