@@ -42,19 +42,20 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 In order to pass a test, each scenario has to correctly run at least twice by the end of the release.
 
-| Scenario  | Release One | Release Two | Release Three - 10/27/25 |
-| ------------- | ------------- | ------------ | ------------
-| Test 1: User creates an account, and the account details are added to the Firebase.  | PASS | PASS | Awaiting Test... |
-| Test 2: The user logs in with their created account details, and sees the homepage.  | PASS | PASS | Awaiting Test... |
-| Test 3: The user navigates through screens using the bottom window bar. | PASS | PASS | Awaiting Test... |
-| Test 4: User is able to interact with the map, located on the Map page. | PASS | PASS | Awaiting Test... |
-| Test 5: The user effectively logs out of the application using the "logout" button. | PASS | PASS | Awaiting Test... |
-| Test 6: The user navigates to a court check-in page. | Not yet implemented | Not yet implemented | Awaiting Test... |
-| Test 7: The user can type in chat. | Not yet implemented | Not yet implemented | Awaiting Test... |
-| Test 8: The user can read other peoples messages in chat. | Not yet implemented | Not yet implemented | Awaiting Test... |
-| Test 9: The user can find their current location on the map. | Not yet implemented | Not yet implemented | Awaiting Test... |
-| Test 10: The user navigates to a court check in page. | Not yet implemented | Not yet implemented | Awaiting Test... |
-| Test 11: User information is saved on profile page and persists between log-ins. | Not yet implemented | Not yet implemented | Awaiting Test... |
+| Scenario  | Release One | Release Two | Release Three - 10/27/25 | Release Three - 11/3/25 | Release Three - 11/10/25 | Release Three - 11/16/25 |
+| -------- | ------------ | ------------ | ------------------------- | ------------------ | ------------------ | ----------------- |
+| Test 1: User creates an account, and the account details are added to the Firebase. | PASS | PASS | PASS  | PASS  | PASS  | PASS  |
+| Test 2: The user logs in with their created account details, and sees the homepage. | PASS | PASS | PASS  | PASS  | PASS  | PASS  |
+| Test 3: The user navigates through screens using the bottom window bar. | PASS | PASS | PASS  | PASS  | PASS | PASS  |
+| Test 4: User is able to interact with the map, located on the Map page. | PASS | PASS | PASS  | PASS  | PASS | PASS  |
+| Test 5: The user effectively logs out of the application using the "logout" button. | PASS | PASS | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 6: The user navigates to a court check-in page. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 7: The user can type in chat. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 8: The user can read other peoples messages in chat. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 9: The user can find their current location on the map. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 10: The user navigates to a court check in page. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+| Test 11: User information is saved on profile page and persists between log-ins. | Not yet implemented | Not yet implemented | Awaiting Test... | Awaiting Test... | Awaiting Test... | Awaiting Test... |
+
 
 
 ### Meeting Log:
