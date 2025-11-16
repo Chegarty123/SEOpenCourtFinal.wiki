@@ -73,3 +73,11 @@
 | Sprint 10 | 11/3/25 | Began planning our poster. | IC | 50 |
 | Sprint 10 | 11/5/25 | Worked on the app. Added friend list, redesigned home screen, and more. | OC | 120 |
 | Sprint 10 | 11/7/25 | Debugging and adding more features to app. | OC | 60 | 
+
+### SPRINT ELEVEN:
+| Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
+|----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
+| Sprint 11 | 11/10/25 | Made some quick fixes to the app. Removed some components we deemed "out of our scope." | IC | 50 |
+| Sprint 11 | 11/12/25 | Debugging our app. | IC | 40 |
+| Sprint 11 | 11/14/25 | Created the outline of our poster. | IC | 50 | 
+| Sprint 11 | 11/15/25 | Added a "friends you may know" feature to the app. | OC | 50 | 
