@@ -69,6 +69,8 @@ This is to document out of class meetings.
 | 9/12/2025   | Brendan, Colin, Tyler          | 2.5 hours – On Campus  | We started creating our app. This includes creating the distinct pages, adding Firebase user authentication, and linking the map API.                       |
 | 9/26/2025   | Brendan, Colin, Tyler          | 2 hours – On Campus    | We made substantial progress for our next release. This included changes to the map page, profile page, and more.                                           |
 | 10/5/2025   | Brendan, Colin, Tyler          | 3 hours – On Campus    | We made our final changes for release two. This includes updates to the profile page, map page, and home screen. Also, we connected each user profile to Firebase, so it would save correctly. |
+| 11/6/2025   | Brendan, Colin, Tyler          | 2.5 hours – On Campus    | During this meeting we made a number of changes to our app. We added a Friend List and completely updated the UI. |
+| 11/8/2025   | Brendan, Colin, Tyler          | 2 hours – On Campus    | Changes to user profiles and DMs. |
 
 
 
