@@ -14,9 +14,13 @@ Some features of the application
 
 -Specific "check in" pages for each court.
 
--A community tab for users to interact and find teams. 
+-Specified chat rooms for each distinct court.
 
-### Note: This abstract was reviewed on 10/5/2025 and is consistent with the progress being made.
+-Direct messaging between users.
+
+-A fully functional friends list.
+
+### Note: This abstract was reviewed on 11/16/2025 and is consistent with the progress being made.
 
 ### Adjustments from CSC 4700:
 
@@ -78,7 +82,7 @@ This is to document out of class meetings.
 
 | Release One | Release Two | Release Three |
 | ------------- | ------------- | ------------- |
-| For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| For this past release, we did a good job of communicating and splitting up the work evenly. This allowed us to all work at our own pace and distribute the work in a way that was optimal for everyone. For the next release we should work on organizing our code and continuing to meet earlier in the process. | This was definitely our most productive release to date. We completely revamped our UI, making the home screen look much cleaner. Additionally, we added numerous new components to our app. This includes fully functional chat rooms, revamped profiles, friends lists, DMs, onboarding for new users, and much more. We were successful this release because we met early on, and very often. | 
+| For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| For this past release, we did a good job of communicating and splitting up the work evenly. This allowed us to all work at our own pace and distribute the work in a way that was optimal for everyone. For the next release we should work on organizing our code and continuing to meet earlier in the process. | This was definitely our most productive release to date. We completely revamped our UI, making the home screen look much cleaner. Additionally, we added numerous new components to our app. This includes fully functional chat rooms, revamped profiles (including badges), friends lists, DMs, onboarding for new users, and much more. We were successful this release because we met early on, and very often. | 
 
 ### Defects:
 -Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
