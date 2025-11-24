@@ -81,3 +81,9 @@
 | Sprint 11 | 11/12/25 | Debugging our app. | IC | 40 |
 | Sprint 11 | 11/14/25 | Created the outline of our poster. | IC | 50 | 
 | Sprint 11 | 11/15/25 | Added a "friends you may know" feature to the app. | OC | 50 | 
+
+### SPRINT TWELVE:
+| Sprint   | Date    | Description                                                                                                      | IC/OC| Time (Min) |
+|----------|---------|------------------------------------------------------------------------------------------------------------------|------|-------|
+| Sprint 12 | 11/17/25 | Worked on poster.| IC | 50 |
+| Sprint 12 | 11/19/25 | Decided on what we wanted to focus on for the rest of our time. | IC | 40 |
