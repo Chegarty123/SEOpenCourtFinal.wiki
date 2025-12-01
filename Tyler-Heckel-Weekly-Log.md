@@ -87,4 +87,11 @@ SPRINT ELEVEN:
 | Sprint 11 | 11/11/25 | Changed court marker name text popups to fit the dark theme. | OC | 30 |
 | Sprint 11 | 11/12/25 | Added badge system, logic for assigning badges to accounts, and the ability to display and view badges on user accounts. | OC | 180 |
 | Sprint 11 | 11/12/25 | Adjusted some badge assigning logic. | IC | 30 |
-| Sprint 11 | 11/14/25 |  | IC | 50 |
+| Sprint 11 | 11/14/25 | Started outlining our poster. | IC | 50 |
+
+SPRINT TWELVE:
+
+| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Sprint 12 | 11/17/25 | Began planning our poster. | IC | 50 |
+| Sprint 12 | 11/19/25 | Worked on general re-designing and organizing Trello tasks. | IC | 50 |
