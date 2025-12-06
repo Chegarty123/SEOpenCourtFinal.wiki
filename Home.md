@@ -1,3 +1,159 @@
+## Table of Contents
+
+1. [Final Artifact Links](#final-artifact-links)  
+   - [Final Abstract with Project Title and Team Member Names](#final-abstract-with-project-title-and-team-member-names)  
+   - [Final Poster](#final-poster)  
+   - [Lightning Talk](#lightning-talk)  
+   - [Project Management](#project-management)  
+   - [Final Demo Video](#final-demo-video)
+
+2. [Requirements](#requirements)  
+   - [Key User Stories](#key-user-stories)  
+   - [Requirements Analysis Artifact](#requirements-analysis-artifact)
+
+3. [Scope Adjustments](#scope-adjustments)
+
+4. [Risks](#risks)
+
+5. [Design](#design)  
+   - [Design Narrative](#design-narrative)  
+   - [Design Diagrams](#design-diagrams)
+
+6. [Implementation](#implementation)  
+   - [Development Environment](#development-environment)  
+   - [Implementation Challenges](#implementation-challenges)  
+   - [Code Samples](#code-samples)  
+   - [User Interface](#user-interface)
+
+7. [Testing](#testing)  
+   - [Test Scenarios](#test-scenarios)  
+   - [Alpha Test Results](#alpha-test-results)  
+   - [Known Issues](#known-issues)
+
+8. [Future Plans for the Project](#future-plans-for-the-project)
+
+9. [Project Retrospective](#project-retrospective)  
+   - [Reflection](#reflection)  
+   - [Curriculum](#curriculum)  
+   - [Advice](#advice)
+
+## Final Artifact Links
+
+### Final Abstract with Project Title and Team Member Names
+Project Name: OpenCourt
+
+Project Members: Brendan Quigley, Colin Hegarty, Tyler Heckel
+
+Project Abstract:
+All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is a mobile application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowdsourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the court's status on the app.
+
+Primary Features of the Application:
+
+-Fully functional on mobile devices.
+
+-A log-in screen that connects to Firebase, saving user information.
+
+-An interactive map page that displays the locations of each court on campus.
+
+-Distinct "check in" pages for each court.
+
+-A user-specific profile page.
+
+-Specified chat rooms for each distinct court.
+
+-Direct messaging between users.
+
+-Group chat messaging between users.
+
+-A fully functional friends list.
+
+-Activity tracker for friends.
+
+-Weather tracker relative to user location.
+
+-Tracking each user’s relative distance from a court (in miles and minutes).
+
+-Onboarding process for new users.
+
+### Final Poster
+Here is the link to our final poster:
+
+https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/main/poster/OpenCourtPoster.jpg
+
+### Lightning Talk
+Here is the link to our lightning talk slides: 
+
+https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/main/lightning-talk/OpenCourt%20Lightning%20Talk%20Final.pptx
+
+### Project Management
+Here is the link to our Trello board:
+
+https://trello.com/b/IxpEgLWl/team3-opencourt
+
+### Final Demo Video
+Here is the link to our final demo video:
+
+
+## Requirements
+
+### Key User Stories
+
+### Requirements Analysis Artifact
+
+
+
+## Scope Adjustments
+
+
+
+## Risks
+
+
+
+## Design
+
+### Design Narrative
+
+### Design Diagrams
+
+
+
+## Implementation
+
+### Development Environment
+
+### Implementation Challenges
+
+### Code Samples
+
+### User Interface
+
+
+
+## Testing
+
+### Test Scenarios
+
+### Alpha Test Results
+
+### Known Issues
+
+
+
+## Future Plans for the Project
+
+
+
+## Project Retrospective
+
+### Reflection
+
+### Curriculum
+
+### Advice
+
+
+
 ### Abstract:
 
 All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowd sourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
