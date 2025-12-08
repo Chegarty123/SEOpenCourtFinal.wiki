@@ -96,11 +96,3 @@ SPRINT TWELVE:
 | Sprint 12 | 11/17/25 | Worked on our poster. | IC | 50 |
 | Sprint 12 | 11/19/25 | Discussed what we wanted to spend the rest of our time on. | IC | 50 |
 | Sprint 12 | 11/21/25 | Finalized poster design. | IC | 50 |
-
-SPRINT THIRTEEN:
-
-| Sprint # | Date | Task Description | IC / OC | Time Spent (min)|
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sprint 12 | 12/1/25 | Adjusted our final slide deck. | IC | 50 |
-| Sprint 12 | 12/3/25 |  | IC | 50 |
-| Sprint 12 | 12/5/25 |  | IC | 50 |
