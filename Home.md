@@ -187,15 +187,21 @@ During our testing, we never came across any specific bugs that we had to list a
 
 ### Reflection
 
+Our group was able to collaborate and work together well, keeping within our scope and core ideas. We felt our chemistry helped us to succeed and complete tasks with the highest efficiency possible. We were able to complete every main aspect of our app that we envisioned in the beginning. Together as a team, we were also able to come up with countless ideas for what we wanted to do with the app in the future. Some improvements with our approach include more in-person meetings, as well as better organization of code in the beginning, so that it does not affect us later in the project. We had all of our code for our screens in our app.js file for the first quarter of the semester, which made things confusing and hard to find. Eventually, this was changed, and everything was organized and separated to make navigation of the codebase easier and more efficient. We also learned some invaluable lessons while working together this semester. It is okay to pivot and change the approach of a project, even if you have a stable base. Our project was originally a web app built with Flutter, but to reach the future of the project we envisioned, we decided it was best to switch to an application built with React. We also found that open communication and sprint planning are a necessity, which helped us to stay on track.        
+
 ### Curriculum
 
+The topics we found most useful for our project were software engineering for our general practice. This helped us familiarize ourselves with agile fundamentals. Platform-based computing was also a big help, for we used react native, which gave us a great foundation that we could use in this project. We would recommend more topics on database management, as a lot of the projects included large databases.   
+
 ### Advice
+
+We really only have one large piece of advice. Do something that you are truly interested in and passionate about. Midway through the semester, our productivity skyrocketed due to how much fun we were having creating the app. We were passionate about it, for it felt like more of a hobby than a task for a class.    
 
 # Old stuff
 
 ### Abstract:
 
-All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowd sourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
+All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowdsourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
 
 Some features of the application
 
