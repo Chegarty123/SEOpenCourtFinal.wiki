@@ -124,8 +124,6 @@ Over the course of the semester, the scope of our project evolved several times.
 
 
 
-
-
 ## Design
 
 ### Design Narrative
@@ -137,10 +135,63 @@ Over the course of the semester, the scope of our project evolved several times.
 ## Implementation
 
 ### Development Environment
+For our project, we utilized several helpful technologies...
+
+-Primarily, we utilized Firebase to store all sorts of data revolving around the app. This includes user account information, court check-ins, court chat logs, and user messages. 
+
+-We used ExpoGo to run the app on our phones while testing.
+
+-We all coded the project using Visual Studio Code.
+
+-All of the pages of our app were coded using JavaScript. 
+
+-For our map page, we pulled from the Google Maps API. Additionally, we pulled from the Tenor API for our GIFs.
+
+-We used React Native to build our app. 
 
 ### Implementation Challenges
+In general, the toughest implementation challenge we faced was moving our project from Flutter to React Native. Since the first version of our app was fully functional with Flutter, many of its components were broken after the switch. So, we essentially had to "start over," and re-implement each pre-existing component of our app. Additionally, during the switch from Flutter to React Native, we had to download and navigate all sorts of packages. At times this process was a bit frustrating, but we were able to figure it out after a lot of troubleshooting. This just meant there were many large pushes to our GitHub.
+
+In addition to the switch from Flutter to React Native, there were times where we had some trouble implementing specific features. For example, we had a bit of trouble getting some components of the chat page to work, like searching for GIFs. Since we had to pull from the API, this step took a bit of extra attention. Additionally, we had some trouble implementing user badges. This feature required us to create the design for each badge and then add it to each users profile, as appropriate.  
 
 ### Code Samples
+
+First, we have the fix to our GIF issue. This allows users to post their GIFs in DMs and group chats.
+
+```javascript
+const handleSearchGifs = async () => {
+  if (!gifSearch.trim()) {
+    setGifResults([]);
+    return;
+  }
+  setGifLoading(true);
+  try {
+    const results = await searchGifs(gifSearch.trim(), 25);
+    setGifResults(results);
+  } catch (err) {
+    console.log("Error fetching GIFs:", err);
+  } finally {
+    setGifLoading(false);
+  }
+};
+```
+
+Next, we have the code that appropriately assigns badges to user profiles.
+
+```javascript
+const joinDate = new Date(data.memberSince || memberSince);
+
+if (joinDate <= new Date("2025-10-12") && !earnedBadges.includes("Co-Founder")) {
+  earnedBadges.push("Co-Founder");
+}
+const today = new Date();
+const tomorrow = new Date(today);
+tomorrow.setDate(today.getDate() + 1);
+
+if (joinDate <= tomorrow && !earnedBadges.includes("Alpha")) {
+  earnedBadges.push("Alpha");
+}
+```
 
 ### User Interface
 
