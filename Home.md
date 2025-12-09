@@ -194,8 +194,10 @@ if (joinDate <= tomorrow && !earnedBadges.includes("Alpha")) {
 ```
 
 ### User Interface
-
-
+![Home Screen](homeScreen.jpg)
+![Map Screen](mapScreen.jpg)
+![Friend List](friendList.jpg)
+![Profile Page](profilePage.jpg)
 
 ## Testing
 
