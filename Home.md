@@ -194,10 +194,10 @@ if (joinDate <= tomorrow && !earnedBadges.includes("Alpha")) {
 ```
 
 ### User Interface
-<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/homeScreen.jpg" width="300px" />
-<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/mapScreen.jpg" width="300px" />
-<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/friendList.jpg" width="300px" />
-<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/profilePage.jpg" width="300px" />
+<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/homeScreen.jpg" width="150px" />
+<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/mapScreen.jpg" width="150px" />
+<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/friendList.jpg" width="150px" />
+<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/profilePage.jpg" width="150px" />
 
 
 
