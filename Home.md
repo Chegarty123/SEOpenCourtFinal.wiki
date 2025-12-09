@@ -114,7 +114,7 @@ This was the written documentation that addressed the changes we hoped to make f
 
 
 ## Scope Adjustments
-
+Over the course of the semester, the scope of our project evolved several times. Fortunately, it evolved in a positive manner, meaning we were able to tack on several components to our project. Primarily, we shifted from Flutter to React Native. We believed that this switch would give us much more flexibility and would be easier for the users to access. Next, we added a DM/group chat messaging system. Initially, we believed that implementing this feature would be far too difficult. However, we were able to find a way to put in into our app seamlessly. This addition will boost user interaction, which is a primary tenet of our app.
 
 
 ## Risks
