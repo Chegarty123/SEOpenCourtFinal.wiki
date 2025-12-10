@@ -267,35 +267,7 @@ The topics we found most useful for our project were software engineering for ou
 
 We really only have one large piece of advice. Do something that you are truly interested in and passionate about. Midway through the semester, our productivity skyrocketed due to how much fun we were having creating the app. We were passionate about it, for it felt like more of a hobby than a task for a class.    
 
-# Old stuff
-
-### Abstract:
-
-All across Villanova, there are several basketball courts available for use. However, one common pitfall among students on campus is knowing when a particular court is available. Our solution for this problem is OpenCourt! OpenCourt is an application that displays the current status of each court on campus. This provides students with a good idea of which are worth traveling to, saving them the hassle of having to wait to play. To collect data for this project, crowdsourcing is key. Essentially, when someone arrives at a court, they need to "check in," which updates the courts status on the app.
-
-Some features of the application
-
--Fully functional on mobile devices.
-
--A log-in screen that connects to a database, saving user information.
-
--An interactive map displaying the locations of each court on campus.
-
--A user-specific profile page.
-
--Specific "check in" pages for each court.
-
--Specified chat rooms for each distinct court.
-
--Direct messaging between users.
-
--A fully functional friends list.
-
-### Note: This abstract was reviewed on 11/16/2025 and is consistent with the progress being made.
-
-### Adjustments from CSC 4700:
-
-Since we are continuing our project from CSC 4700, we had a solid baseline. However, after reviewing our final presentation from that semester, we came up with multiple areas of potential improvement. Primarily, we want to alter our tech stack by moving from Flutter to React Native. We believe doing this will give us a bit more flexibility with mobile app development. Next, we want to clean up the UI of our application. This will make the app look better and more approachable. Also, we want to connect our "player-tracker" to Firebase, so we can track users at a deeper level. Final implementations include a profile page, and a community tab to promote user interaction within the app.
+# The information below was on our Wiki before we revamped it for final submission. We decided to keep it here at the bottom since it contains important information. 
 
 ### Team Ground Rules:
 
@@ -313,29 +285,8 @@ Since we are continuing our project from CSC 4700, we had a solid baseline. Howe
 
 -Every member has to do their portion of the workload.
 
-### Test Scenarios:
-
-In order to pass a test, each scenario has to correctly run at least twice by the end of the release.
-
-| Scenario  | Release One | Release Two | Release Three - 10/27/25 | Release Three - 11/3/25 | Release Three - 11/10/25 | Release Three - 11/16/25 |
-| -------- | ------------ | ------------ | ------------------------- | ------------------ | ------------------ | ----------------- |
-| Test 1: User creates an account, and the account details are added to the Firebase. | PASS | PASS | PASS  | PASS  | PASS  | PASS  |
-| Test 2: The user logs in with their created account details, and sees the homepage. | PASS | PASS | PASS  | PASS  | PASS  | PASS  |
-| Test 3: The user navigates through screens using the bottom window bar. | PASS | PASS | PASS  | PASS  | PASS | PASS  |
-| Test 4: User is able to interact with the map, located on the Map page. | PASS | PASS | PASS  | PASS  | PASS | PASS  |
-| Test 5: The user effectively logs out of the application using the "logout" button. | PASS | PASS | PASS  | PASS  | PASS  | PASS  |
-| Test 6: The user navigates to a court check-in page. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-| Test 7: The user can type in chat. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-| Test 8: The user can read other peoples messages in chat. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-| Test 9: The user can find their current location on the map. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-| Test 10: The user navigates to a court check in page. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-| Test 11: User information is saved on profile page and persists between log-ins. | Not yet implemented | Not yet implemented | PASS  | PASS  | PASS  | PASS  |
-
-
 
 ### Meeting Log:
-
-
 This is to document out of class meetings.
 
 | Date       | Attendance                     | Duration              | Summary                                                                                                                                                      |
@@ -355,17 +306,6 @@ This is to document out of class meetings.
 | ------------- | ------------- | ------------- |
 | For this release, we all communicated pretty well and made a good amount of progress. We essentially shifted our tech stack and created the baseline for our entire project. One thing that we could do better is starting earlier in the release timeline, so we can maximize each time period. For the next release, we want to fill out our app. We will accomplish this by adding information to each page and making it look nice.| For this past release, we did a good job of communicating and splitting up the work evenly. This allowed us to all work at our own pace and distribute the work in a way that was optimal for everyone. For the next release we should work on organizing our code and continuing to meet earlier in the process. | This was definitely our most productive release to date. We completely revamped our UI, making the home screen look much cleaner. Additionally, we added numerous new components to our app. This includes fully functional chat rooms, revamped profiles (including badges), friends lists, DMs, onboarding for new users, and much more. We were successful this release because we met early on, and very often. | 
 
-### Alpha Testing:
-
-| Alpha Tester One: | Alpha Tester Two: | Alpha Tester Three: |
-| ------------- | ------------- | ------------- |
-| Name: Kenny Jorge | Name: George Georgelis | Name: Emmett Shea | 
-| Time Spent on App: 90 minutes | Time Spent on App: 15 minutes | Time Spent on App: 30 minutes| 
-| Feedback: As someone who plays basketball on campus, Kenny liked the idea behind the app. After using it, he suggested "dark mode," specific GIFs for chat, and the ability to react to chat messages. These changes would give the app a greater "social media" feel, which would align with the interests of our target audience. | Feedback: George also thought the idea behind our application was very interesting and useful. He suggested adding a feature that listed a users walking distance (in minutes) in relation to each court. This would add another piece of information for each user to consider when traveling to a court. | Feedback: Emmett liked the community aspect of our app. Specifically, he enjoyed the friend list and the user messaging. He suggested the creation of group chats for multiple users. This would bring the community closer together, and also help in the coordination of runs. Also, he said that when we are ready to deploy our app, we should post on social media and spread around QR codes for our app. This would get our name out there and hopefully recruit some of our early users. | 
-| How We Will Address It: To address his comments, we made our app "dark mode," since it appears easier on the eyes that way. Also, we have GIFs and chat reactions added. This gives the app a greater social media feel, and also makes it nicer to look at. | How We Will Address It: We added the walking distance (in minutes) next to each court. This gives users a rough idea of how far each court it from their current location. | How We Will Address It: We added the ability to create group chats within the direct messaging page. To do this, there's a button that leads to a pop-up, allowing users to create a group chat. Also, in terms of marketing, we are going to follow Emmett's suggestions by spreading QR codes around campus and promoting it on numerous social media applications. We hope that this will allow us to create our initial baseline of users, who will hopefully spread word about the app to their friends.  | 
-
-### Defects:
--Currently, we have no specific defects that we are working on. If any specific defects arise, we will add them as "Issues" within the repository.
 
 ### AI Notice:
 -We utilized AI for guidance in connecting parts of our application to databases, and for debugging purposes.
