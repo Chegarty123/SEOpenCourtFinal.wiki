@@ -238,7 +238,19 @@ In order to pass a test, each scenario has to correctly run at least twice by th
 During our testing, we never came across any specific bugs that we had to list as issues. Usually, when we came across an issue while personally testing, we would fix it immediately. 
 
 ## Future Plans for the Project
+In the future, we hope to release OpenCourt to the general public. All three of us hope to continue working on this app since it's something that we're all passionate about. However, before releasing it we want to implement a few additional features:
 
+-Restrict court log-ins by a user's distance from court.
+
+-Potential user-court submissions.
+
+-Branch out from Villanova's campus.
+
+-Additional achievements for playing.
+
+-Player stat tracking.
+
+-Profile banners that can be earned as incentives. 
 
 
 ## Project Retrospective
