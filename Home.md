@@ -127,9 +127,12 @@ Over the course of the semester, the scope of our project evolved several times.
 ## Design
 
 ### Design Narrative
+In our design diagram, you can easily see the general layout of our application. First, we have the Login page which allows users to easily get into our app by entering their specific information. Then we have the Home page, which contains a widget displaying useful information for the users. On the bottom of this page there is a navigation bar, which allows users to flip between pages very easily. Moving on, we have the Settings and Profile pages. In our actual app, we decided to merge these two pages together since it made logical sense. On the combined page, users can display distinct information about themselves like their position, favorite team, a bio, and grade level. There is also a log-out button that allows them to leave the app. Next to the Profile page we have the Map page. This displays each marked court on Villanova's campus, with a sliding navigation bar doing the same on the bottom of the screen. By clicking on one of these courts, users can either enter the court chat room or check into the court. Finally, we have the Friend page which allows users to connect easily. This page displays each players unique friend list and also allows them to search for others easily.
+
+One component missing from this diagram is the Messaging page. This allows users to either create DMs or group chats, and demonstrates the same functionality as the court chats. 
 
 ### Design Diagrams
-
+<img src="https://raw.githubusercontent.com/Chegarty123/SEOpenCourtFinal/main/designDiagram.jpg" width="750px" />
 
 
 ## Implementation
